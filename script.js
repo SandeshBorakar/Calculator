@@ -5,7 +5,7 @@ function appendNumber(num) {
 }
 
 function appendOperator(operator) {
-    display.value += operator; //appends the operator
+    display.value += operator; //appends the operator as a string
 }
 
 function clearDisplay() {
@@ -14,8 +14,8 @@ function clearDisplay() {
 
 function calculate() {
     try {
-        display.value = eval(display.value); // evaluates the given string and displays the results
+        display.value = eval(display.value); // evaluates the given string and displays the results 
     } catch (error) {
-        display.value = 'Error'; // diplays the errro has occured.
+        display.value = 'Error'; // diplays the errro has occured. this avoides to crash the program.
     }
 }
